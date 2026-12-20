@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luciaocchialini-cmyk.github.io/fuga-selvagem/sitemap.xml
